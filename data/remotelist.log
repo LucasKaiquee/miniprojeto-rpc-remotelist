@@ -1,0 +1,7 @@
+{"op":"append","list_id":1,"value":10}
+{"op":"append","list_id":1,"value":20}
+{"op":"append","list_id":1,"value":30}
+{"op":"append","list_id":2,"value":100}
+{"op":"append","list_id":2,"value":200}
+{"op":"remove","list_id":1,"value":30}
+{"op":"remove","list_id":1,"value":20}
